@@ -1,3 +1,9 @@
+_This page is partially outdated.   
+First of all, most of the time, you should consider using `docker exec` from the host machine to access the innerside container.  
+If you still want to access the container by sshing into a specific port of your host, this still works. Not sure your really want to do that.  
+It seems also that Ovh now ships kernels that are docker compatible, so no need anymore to go into the kernel compilation.  
+This is kept however as a learning curve I had to follow on using docker..._  
+
 This page gives information and links about what I learned trying to install a docker container that can be sshed into from the outside world on a dedicated server.
 
 I started initially from [the ssh daemon example from the Docker hub documentation](https://docs.docker.com/examples/running_ssh_service/)
